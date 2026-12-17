@@ -43,12 +43,12 @@
 
 本家族共包含 **4 套独立精修字库**，均同时提供桌面端 **TrueType (`.ttf`)** 与网页端 **WOFF2 (`.woff2`)**，每套含 **12,222 个字形**（覆盖 GB2312 / 常用简繁 / 2,450+ 生僻人名地名扩展汉字及完整现代出版标点符号）：
 
-| 版本名称 | 中文样式名 | CSS `font-weight` | TTF 文件 | WOFF2 文件 | 适用场景 |
-| :--- | :--- | :---: | :--- | :--- | :--- |
-| **SongLean** | 宋拓瘦峭 | `300` | `fonts/ttf/JiuchenggongOuyangKai_V8_SongLean.ttf` | `fonts/woff2/JiuchenggongOuyangKai_V8_SongLean.woff2` | 古籍影印、诗词题跋、高清大字书卷 |
-| **Regular** | 标准常规 | `400` | `fonts/ttf/JiuchenggongOuyangKai_V8_Regular.ttf` | `fonts/woff2/JiuchenggongOuyangKai_V8_Regular.woff2` | 通用标题、品牌视觉、海报与中大号排版 |
-| **MingBold** | 明清厚重 | `700` | `fonts/ttf/JiuchenggongOuyangKai_V8_MingBold.ttf` | `fonts/woff2/JiuchenggongOuyangKai_V8_MingBold.woff2` | 醒目主标题、书籍封面、石刻牌匾风格 |
-| **Text** | 小字光学版 | `400` (Text) | `fonts/ttf/JiuchenggongOuyangKai_V8_Text.ttf` | `fonts/woff2/JiuchenggongOuyangKai_V8_Text.woff2` | 12–18pt 电子书正文、长文网页阅读 |
+| 版本 | 字重 | 下载 | 适用场景 |
+| :--- | :---: | :---: | :--- |
+| **SongLean**（宋拓瘦峭） | `300` | [TTF](fonts/ttf/JiuchenggongOuyangKai_V8_SongLean.ttf) · [WOFF2](fonts/woff2/JiuchenggongOuyangKai_V8_SongLean.woff2) | 碑帖原味、诗文标题、艺术排版 |
+| **Regular**（标准常规） | `400` | [TTF](fonts/ttf/JiuchenggongOuyangKai_V8_Regular.ttf) · [WOFF2](fonts/woff2/JiuchenggongOuyangKai_V8_Regular.woff2) | 通用正文、电子书与网页排版 |
+| **MingBold**（明清厚重） | `700` | [TTF](fonts/ttf/JiuchenggongOuyangKai_V8_MingBold.ttf) · [WOFF2](fonts/woff2/JiuchenggongOuyangKai_V8_MingBold.woff2) | 醒目标题、匾额海报、加重强调 |
+| **Text**（正文光学） | `400` | [TTF](fonts/ttf/JiuchenggongOuyangKai_V8_Text.ttf) · [WOFF2](fonts/woff2/JiuchenggongOuyangKai_V8_Text.woff2) | 小字号长文阅读、高屏显清晰度 |
 
 ---
 
