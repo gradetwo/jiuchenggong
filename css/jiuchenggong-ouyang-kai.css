@@ -1,0 +1,53 @@
+/* Jiuchenggong Ouyang Kai v8.4.0 — Web Font Stylesheet
+ * License: SIL OFL 1.1 / Arphic PL 1999 (see LICENSE & NOTICE.md)
+ */
+
+@font-face {
+  font-family: "Jiuchenggong Ouyang Kai V8";
+  src:
+    url("../fonts/woff2/JiuchenggongOuyangKai_V8_SongLean.woff2") format("woff2"),
+    url("../fonts/ttf/JiuchenggongOuyangKai_V8_SongLean.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Jiuchenggong Ouyang Kai V8";
+  src:
+    url("../fonts/woff2/JiuchenggongOuyangKai_V8_Regular.woff2") format("woff2"),
+    url("../fonts/ttf/JiuchenggongOuyangKai_V8_Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Jiuchenggong Ouyang Kai V8";
+  src:
+    url("../fonts/woff2/JiuchenggongOuyangKai_V8_MingBold.woff2") format("woff2"),
+    url("../fonts/ttf/JiuchenggongOuyangKai_V8_MingBold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Jiuchenggong Ouyang Kai V8 Text";
+  src:
+    url("../fonts/woff2/JiuchenggongOuyangKai_V8_Text.woff2") format("woff2"),
+    url("../fonts/ttf/JiuchenggongOuyangKai_V8_Text.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.ouyang-songlean { font-family: "Jiuchenggong Ouyang Kai V8", serif; font-weight: 300; }
+.ouyang-regular  { font-family: "Jiuchenggong Ouyang Kai V8", serif; font-weight: 400; }
+.ouyang-mingbold { font-family: "Jiuchenggong Ouyang Kai V8", serif; font-weight: 700; }
+.ouyang-text     { font-family: "Jiuchenggong Ouyang Kai V8 Text", "Jiuchenggong Ouyang Kai V8", serif; font-weight: 400; }
+
+.ouyang-vertical {
+  writing-mode: vertical-rl;
+  font-feature-settings: "vert" 1, "vpal" 1, "calt" 1;
+}

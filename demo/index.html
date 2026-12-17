@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>九成宫欧楷 V8.4 · 在线试写与字体样张</title>
+  <link rel="stylesheet" href="../css/jiuchenggong-ouyang-kai.css" />
+  <style>
+    :root {
+      --paper: #f8f4ea;
+      --card: #fffdf8;
+      --ink: #1e1c1a;
+      --muted: #6c6258;
+      --border: #dfd6c5;
+      --accent: #9b2d23;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 20px 64px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Jiuchenggong Ouyang Kai V8 Text", "Jiuchenggong Ouyang Kai V8", serif;
+      line-height: 1.75;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    header {
+      text-align: center;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+    h1 {
+      font-family: "Jiuchenggong Ouyang Kai V8", serif;
+      font-weight: 700;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      margin: 0 0 8px;
+      letter-spacing: 0.08em;
+    }
+    .subtitle { color: var(--muted); font-size: 1.05rem; margin: 0; }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 18px;
+      align-items: center;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-bottom: 20px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+    }
+    .controls label { display: inline-flex; align-items: center; gap: 6px; color: #3a342e; }
+    select, input[type="range"] { accent-color: var(--accent); }
+    .stage {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 36px 40px;
+      min-height: 360px;
+      outline: none;
+      overflow-x: auto;
+      transition: all 0.2s ease;
+    }
+    .stage.vertical {
+      writing-mode: vertical-rl;
+      height: 560px;
+      width: 100%;
+      line-height: 2.1;
+    }
+    .meta {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 13px;
+      font-family: system-ui, -apple-system, sans-serif;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>九成宫欧楷 V8.4</h1>
+      <p class="subtitle">唐欧阳询《九成宫醴泉铭》宋拓本开源字体家族 · 12,222 字形 · 4 字重/光学尺寸 · WOFF2 + OpenType</p>
+    </header>
+
+    <div class="controls">
+      <label>
+        字体版本：
+        <select id="edition">
+          <option value="ouyang-songlean">宋拓瘦峭 SongLean (300)</option>
+          <option value="ouyang-regular" selected>标准常规 Regular (400)</option>
+          <option value="ouyang-mingbold">明清厚重 MingBold (700)</option>
+          <option value="ouyang-text">正文小字光学版 Text (400)</option>
+        </select>
+      </label>
+      <label>
+        字号：<span id="sizeVal">36px</span>
+        <input id="size" type="range" min="14" max="88" value="36" />
+      </label>
+      <label><input id="vert" type="checkbox" /> 竖排古籍模式</label>
+      <label><input id="calt" type="checkbox" checked /> 上下文异体 (calt)</label>
+      <label><input id="ss01" type="checkbox" /> 居中标点 (ss01)</label>
+    </div>
+
+    <div id="stage" class="stage ouyang-regular" contenteditable="true" style="font-size: 36px; font-feature-settings: 'calt' 1, 'palt' 1;">
+庆历四年春，滕子京谪守巴陵郡。越明年，政通人和，百废具兴，乃重修岳阳楼，增其旧制，刻唐贤今人诗赋于其上，属予作文以记之。
+
+予观夫巴陵胜状，在洞庭一湖。衔远山，吞长江，浩浩汤汤，横无际涯，朝晖夕阴，气象万千，此则岳阳楼之大观也，前人之述备矣。
+
+（点击此处可直接编辑任意汉字，测试生僻字：喆堃淼犇鑫宸煜曦璟玥——……·～〈九成宫〉2026℃）
+    </div>
+
+    <div class="meta">
+      <span>开源协议：SIL OFL 1.1 / Arphic Public License 1999 / MIT</span>
+      <span>可直接部署至 GitHub Pages 作为字体官网演示页</span>
+    </div>
+  </div>
+
+  <script>
+    const stage = document.getElementById("stage");
+    const edition = document.getElementById("edition");
+    const size = document.getElementById("size");
+    const sizeVal = document.getElementById("sizeVal");
+    const vert = document.getElementById("vert");
+    const calt = document.getElementById("calt");
+    const ss01 = document.getElementById("ss01");
+
+    function update() {
+      stage.className = "stage " + edition.value + (vert.checked ? " vertical" : "");
+      stage.style.fontSize = size.value + "px";
+      sizeVal.textContent = size.value + "px";
+      const feats = [];
+      feats.push(`"calt" ${calt.checked ? 1 : 0}`);
+      feats.push(`"ss01" ${ss01.checked ? 1 : 0}`);
+      feats.push(vert.checked ? '"vert" 1, "vpal" 1' : '"palt" 1');
+      stage.style.fontFeatureSettings = feats.join(", ");
+    }
+    [edition, size, vert, calt, ss01].forEach(el => el.addEventListener("input", update));
+    update();
+  </script>
+</body>
+</html>
