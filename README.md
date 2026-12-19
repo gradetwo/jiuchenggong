@@ -129,3 +129,5 @@ python3 scripts/verify_fonts.py
 ## 参与贡献
 
 欢迎通过 [Issues](.github/ISSUE_TEMPLATE/glyph-bug-report.md) 反馈任何单字缺陷（如黑坨、断笔、字重突兀、缺字或排版对齐问题），详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+> **协议一句话**：SIL Open Font License 1.1。嵌入 app 免授权，商用亦可，保留版权声明与 LICENSE 即可，字体本身不得单独出售。改字体再分发须仍用 OFL，且不得使用保留字体名「Jiuchenggong Ouyang Kai / 九成宫欧楷」。只用不改，你的 app 代码协议不受影响。
